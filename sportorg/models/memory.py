@@ -1845,7 +1845,18 @@ class Race:
         try:
             return cur_dict[obj_id]
         except KeyError:
+            pass
+        if obj_id is None:
             return None
+        # Objects added after the race was loaded (GUI, imports, draws) are not
+        # in the id index; without this lookup, updates from plugins or
+        # Teamwork would create a second object with the same id.
+        key = str(obj_id)
+        for item in self.list_obj[obj_name]:
+            if str(item.id) == key:
+                cur_dict[key] = item
+                return item
+        return None
 
     def update_obj(self, obj, dict_obj):
         obj.update_data(dict_obj)
