@@ -185,3 +185,28 @@ def test_plugin_settings_are_normalized() -> None:
     finally:
         settings.SETTINGS.plugins = original_plugins
         settings.SETTINGS.plugin_settings = original_plugin_settings
+
+
+def test_plugin_update_finds_person_added_after_loading() -> None:
+    client = PluginClient()
+    person = race().add_new_person(append_to_race=True)  # not in the id index
+    person.name = "Before"
+    person_count = len(race().persons)
+    person_data = person.to_dict()
+    person_data["name"] = "After"
+
+    try:
+        client.apply_entity_update(
+            PluginEntityUpdate(
+                process=None,
+                request_id="plugin-1",
+                method="sportorg.person.update",
+                params={"operation": "updated", "entity": person_data},
+            )
+        )
+
+        assert len(race().persons) == person_count
+        assert person.name == "After"
+    finally:
+        race().delete_persons_by_id([person.id])
+        race().person_index.pop(str(person.id), None)
