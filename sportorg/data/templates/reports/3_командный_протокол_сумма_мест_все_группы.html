@@ -1,0 +1,361 @@
+{% extends "base.html" %}
+{% block title %}Результаты{% endblock %}
+{% block head %}{{ super() }}{% endblock %}
+{% block content %}
+<div class="text-center">
+    <h3>{{ race.data.description }} <br>{{ race.data.start_datetime|date }} {{ race.data.location }}</h3>
+    <h2>ПРОТОКОЛ РЕЗУЛЬТАТІВ</h2>
+</div>
+<div id="results-tables"></div>
+<div>
+    <table class="empty-table">
+        <tr>
+            <td><b>Головний суддя:</b></td>
+            <td width="150px"></td>
+            <td><b>{{ race.data.chief_referee }}</b></td>
+        </tr>
+        <tr>
+            <td><b>Головний секретар:</b></td>
+            <td width="150px"></td>
+            <td><b>{{ race.data.secretary }}</b></td>
+        </tr>
+    </table>
+</div>
+
+<script>
+    var race = {{race|tojson}};
+    var selected = {{selected|tojson}};
+    
+    // Подготовка данных гонки (если функция определена во внешнем файле)
+    if (typeof racePreparation === 'function') {
+        racePreparation(race);
+    }
+
+    var Scores = {
+        race: race,
+        selected: selected,
+        store: {
+            hideNull: true,
+            sort: 'places',
+            grouping: 'organizations',
+            sum: 'n_all',
+            nsum: 0,
+            // Переменные для хранения размера штрафа
+            penaltyMen: 0,
+            penaltyWomen: 0
+        },
+        fields: [
+            {key: 'index', title: '№'},
+            {key: 'name', title: 'Колектив'},
+            {key: 'places', title: 'Сума місць'},
+            {key: 'count', title: 'Учасників'},
+            {key: 'people', title: 'Учасники'}
+        ],
+        
+        init: function () {
+            // 1. Предварительный расчет штрафов (Оптимизация)
+            this.calculatePenalties();
+            
+            this.showSettings();
+            this.render();
+            return this;
+        },
+
+        // Функция расчета максимального штрафа (вызывается один раз)
+        calculatePenalties: function() {
+            var groupCounts = {};
+            
+            // Проходим по всем результатам гонки
+            this.race.results.forEach(function(r) {
+                if (r.status === 1 && r.person && r.person.group && r.person.group.name) {
+                    var gid = r.person.group.id;
+                    var name = r.person.group.name.toUpperCase();
+                    
+                    if (!groupCounts[gid]) {
+                        groupCounts[gid] = { count: 0, type: 'U' }; // U - unknown
+                        // Определение пола группы
+                        if (name.indexOf('Ч') !== -1 || name.indexOf('M') !== -1) groupCounts[gid].type = 'M';
+                        else if (name.indexOf('Ж') !== -1 || name.indexOf('W') !== -1 || name.indexOf('F') !== -1) groupCounts[gid].type = 'F';
+                    }
+                    groupCounts[gid].count++;
+                }
+            });
+
+            var maxM = 0;
+            var maxF = 0;
+
+            for (var key in groupCounts) {
+                if (groupCounts[key].type === 'M' && groupCounts[key].count > maxM) maxM = groupCounts[key].count;
+                if (groupCounts[key].type === 'F' && groupCounts[key].count > maxF) maxF = groupCounts[key].count;
+            }
+
+            // Штраф = макс. группа + 1
+            this.store.penaltyMen = maxM + 1;
+            this.store.penaltyWomen = maxF + 1;
+        },
+
+    getScores: function (org) {
+        var _this = this;
+        var places = 0;
+        var count = 0;
+        var people = "";
+        var placesArr = []; // Массив для хранения мест участников
+
+        var equal = function (organization) {
+            if (_this.store.grouping === 'organizations') {
+                return organization.id === org.id;
+            } else if (_this.store.grouping === 'regions') {
+                return organization.address.state === org.name;
+            }
+        };
+
+        // Фильтрация результатов
+        var results = this.race.results.filter(function (result) {
+            if (result.status === 1 && result.person && !result.person.is_out_of_competition && result.person.group && result.person.organization && equal(result.person.organization, result.person.group)) {
+                
+                var hasGroupsFilter = _this.selected && _this.selected.groups && _this.selected.groups.length > 0;
+                if (!hasGroupsFilter) return true;
+                return _this.selected.groups.some(function (elem) {
+                    return elem.id === result.person.group.id;
+                });
+            }
+            return false;
+        });
+
+        // --- ЛОГИКА ВЫБОРКИ (2М+1Ж или Стандарт) ---
+        if (_this.store.sum === 'best_3_2m_1f') {
+            var men = results.filter(function(res) {
+                var n = res.person.group.name ? res.person.group.name.toUpperCase() : "";
+                return n.indexOf('Ч') !== -1 || n.indexOf('M') !== -1;
+            });
+            var women = results.filter(function(res) {
+                var n = res.person.group.name ? res.person.group.name.toUpperCase() : "";
+                return n.indexOf('Ж') !== -1 || n.indexOf('W') !== -1 || n.indexOf('F') !== -1;
+            });
+
+            men.sort(function (a, b) { return a.place - b.place; });
+            women.sort(function (a, b) { return a.place - b.place; });
+
+            var selectUniqueGroups = function(list, limit) {
+                var selected = [];
+                var usedGroups = [];
+                for (var i = 0; i < list.length; i++) {
+                    if (selected.length >= limit) break;
+                    var currentGroup = list[i].person.group.id;
+                    if (usedGroups.indexOf(currentGroup) === -1) {
+                        selected.push(list[i]);
+                        usedGroups.push(currentGroup);
+                    }
+                }
+                return selected;
+            };
+
+            var bestMen = selectUniqueGroups(men, 2);
+            var bestWomen = selectUniqueGroups(women, 1);
+            results = bestMen.concat(bestWomen);
+
+            // Штрафы добавляем только к сумме, но НЕ в placesArr
+            var missingMen = 2 - bestMen.length;
+            var missingWomen = 1 - bestWomen.length;
+            if (missingMen > 0) {
+                var pVal = _this.store.penaltyMen || 100;
+                var totalP = pVal * missingMen;
+                places += totalP;
+                people += "Штраф (немає " + missingMen + " чол.): " + totalP + " оч.; ";
+            }
+            if (missingWomen > 0) {
+                var pVal = _this.store.penaltyWomen || 100;
+                var totalP = pVal * missingWomen;
+                places += totalP;
+                people += "Штраф (немає " + missingWomen + " жін.): " + totalP + " оч.; ";
+            }
+        } else {
+            results.sort(function (a, b) { return a.place - b.place; });
+            if (+_this.store.nsum) {
+                results = results.slice(0, +_this.store.nsum);
+            }
+        }
+
+        // Подсчет
+        results.forEach(function (elem) {
+            count++;
+            places += elem.place;
+            placesArr.push(elem.place); // Добавляем реальное место в массив
+            
+            var pName = elem.person.surname + " " + elem.person.name;
+            for (var i = 0; i < _this.race.persons.length; i++) {
+                if (_this.race.persons[i].id === elem.person_id) {
+                    pName = _this.race.persons[i].surname + " " + _this.race.persons[i].name;
+                    break;
+                }
+            }
+            people += elem.place + ": " + pName + " (" + (elem.person.group ? elem.person.group.name : "") + ") " + elem.result + "; ";
+        });
+
+        // ВАЖНО: Сортируем места от лучшего к худшему (1, 2, 5...) для корректного сравнения
+        placesArr.sort(function(a, b){ return a - b; });
+
+        return {places: places, count: count, people: people, placesArr: placesArr};
+    }, 
+getScoresTable: function () {
+        var _this = this;
+        var ret = [];
+        var data = [];
+        
+        if (this.store.grouping === 'organizations') {
+            data = this.race.organizations;
+        } else if (this.store.grouping === 'regions') {
+            var regions = {};
+            this.race.organizations.forEach(function (elem) {
+                if(elem.address && elem.address.state) regions[elem.address.state] = true;
+            });
+            Object.keys(regions).forEach(function (value) {
+                data.push({ id: value, name: value });
+            });
+        }
+
+        for (var i = 0; i < data.length; i++) {
+            var obj = data[i];
+            var s = this.getScores(obj);
+            ret.push({
+                index: 0,
+                name: obj.name,
+                places: s.places,
+                count: s.count,
+                places_int : s.places,
+                people: s.people,
+                placesArr: s.placesArr
+            });
+        }
+
+        if (this.store.hideNull) {
+            ret = ret.filter(function (elem) { return elem.count > 0; });
+        }
+
+        var sortByName = function (a, b) {
+            var nameA = a.name ? a.name.toLowerCase() : '';
+            var nameB = b.name ? b.name.toLowerCase() : '';
+            if (nameA < nameB) return -1;
+            if (nameA > nameB) return 1;
+            return 0;
+        };
+
+        // --- ГЛАВНАЯ ФУНКЦИЯ СОРТИРОВКИ ---
+        var sortFunc = function (a, b) {
+            // 1. Приоритет: Сумма мест (меньше - лучше)
+            if (a.places_int !== b.places_int) {
+                return a.places_int - b.places_int;
+            }
+
+            // 2. Приоритет: Качество мест (Олимпийская система)
+            // Сравниваем массивы мест: [1, 5] лучше чем [2, 4]
+            if (a.placesArr && b.placesArr) {
+                // Идем по длине самого короткого массива
+                var len = Math.min(a.placesArr.length, b.placesArr.length);
+                for (var k = 0; k < len; k++) {
+                    if (a.placesArr[k] !== b.placesArr[k]) {
+                        // Если у команды А место 1, а у Б место 2 -> 1 - 2 = -1 (А выше)
+                        return a.placesArr[k] - b.placesArr[k];
+                    }
+                }
+                
+                // Если места одинаковые (напр [1, 5] и [1, 5]), но у кого-то массив длиннее
+                // (то есть больше реальных участников, меньше штрафов)
+                if (a.placesArr.length !== b.placesArr.length) {
+                    return b.placesArr.length - a.placesArr.length;
+                }
+            }
+
+            // 3. Приоритет: Количество участников (больше - лучше)
+            if (a.count !== b.count) {
+                return b.count - a.count;
+            }
+
+            // 4. По имени
+            return sortByName(a, b);
+        };
+
+        if (this.store.sort === 'name') {
+            sortFunc = sortByName;
+        }
+        
+        ret.sort(sortFunc);
+        
+        var index = 0;
+        ret.forEach(function (elem) { elem.index = ++index; });
+        return ret;
+    },
+
+        render: function () {
+            var resultBlock = document.getElementById('results-tables');
+            resultBlock.innerHTML = '';
+            // Создаем таблицу (предполагается, что TableGenerator подключен внешним скриптом)
+            resultBlock.appendChild(new TableGenerator(this.getScoresTable(), this.fields).getTable({className: 'sportorg-table'}));
+        },
+        
+        showSettings: function () {
+            var _this = this;
+            // Предполагается, что SettingsGenerator подключен внешним скриптом
+            new SettingsGenerator([
+                {
+                    title: 'Об\'єднати по: ',
+                    value: [
+                        {text: 'колективам', value: 'organizations'},
+                        {text: 'регіонам', value: 'regions'}
+                    ],
+                    change: function (arr) {
+                        _this.store.grouping = arr[0];
+                        _this.render();
+                    }
+                },
+                {
+                    title: 'Залік: ',
+                    value: [
+                        {text: 'кращі n серед усіх груп', value: 'n_all'},
+                        {text: 'кращі n в групі', value: 'n_group'},
+                        {text: '3 кращих (2 "Ч" + 1 "Ж")', value: 'best_3_2m_1f'}
+                    ],
+                    change: function (arr) {
+                        _this.store.sum = arr[0];
+                        _this.render();
+                    }
+                },
+                {
+                    title: 'n: ',
+                    value: [
+                        {text: 'всі учасники', value: 0},
+                        {text: '3', value: 3},
+                        {text: '4', value: 4},
+                        {text: '6', value: 6},
+                        {text: '10', value: 10},
+                        {text: '101', value: 101}
+                    ],
+                    change: function (arr) {
+                        _this.store.nsum = arr[0];
+                        _this.render();
+                    }
+                },
+                {
+                    title: 'Сортувати по: ',
+                    value: [
+                        {text: 'сумі місць', value: 'places'},
+                        {text: 'назві', value: 'name'}
+                    ],
+                    change: function (arr) {
+                        _this.store.sort = arr[0];
+                        _this.render();
+                    }
+                },
+                {
+                    title: 'Приховати нульові',
+                    value: this.store.hideNull,
+                    change: function (checked) {
+                        _this.store.hideNull = checked;
+                        _this.render()
+                    }
+                }
+            ]).show();
+        }
+    }.init();
+</script>
+{% endblock %}
