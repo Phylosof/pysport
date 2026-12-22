@@ -16,12 +16,12 @@
 <div>
     <table class="empty-table">
         <tr>
-            <td><b>Главный судья:</b></td>
+            <td><b>Event director:</b></td>
             <td width="150px"></td>
             <td><b>{{ race.data.chief_referee }}</b></td>
         </tr>
         <tr>
-            <td><b>Главный секретарь:</b></td>
+            <td><b>Secretary:</b></td>
             <td width="150px"></td>
             <td><b>{{ race.data.secretary }}</b></td>
         </tr>
@@ -43,7 +43,8 @@
                     name: person.surname + ' ' + person.name,
                     org: (person.organization && String(person.organization.name).slice(0, MAX_ORG_NAME)) || '',
                     qual: Qualification[person.qual],
-                    bib: (person.bib % 1000 + '.' + person.bib / 1000),
+                    bib: (person.bib % 1000 + '.' + ~~(person.bib / 1000)),
+                    _bib: person.bib,
                     card_number: person.card_number,
                     year: person.birth_date ? (new Date(person.birth_date)).getFullYear() : '',
                     start: toHHMMSS(person.start_time),
@@ -54,14 +55,14 @@
         }
         results.sort(function (a, b) {
             if (isRelay && a.start_time === b.start_time) {
-                if (a.bib % 1000 === b.bib % 1000) {
-                    return ~~(a.bib / 1000) - ~~(b.bib / 1000)
+                if (a._bib % 1000 === b._bib % 1000) {
+                    return ~~(a._bib / 1000) - ~~(b._bib / 1000)
                 } else {
-                    return a.bib % 1000 - b.bib % 1000
+                    return a._bib % 1000 - b._bib % 1000
                 }
             }
             if (a.start_time === b.start_time) {
-                return a.bib - b.bib;
+                return a._bib - b._bib;
             }
             return a.start_time - b.start_time
         });
@@ -78,10 +79,10 @@
             for (var _i = 0, resultsList_ = resultsList; _i < resultsList_.length; _i++) {
                 var r = resultsList_[_i];
                 r.index = '';
-                if (r.bib % 1000 !== prevBib) {
+                if (r._bib % 1000 !== prevBib) {
                     index++;
                     results.push({index: index});
-                    prevBib = r.bib % 1000;
+                    prevBib = r._bib % 1000;
                 }
                 results.push(r);
             }
@@ -95,7 +96,7 @@
             {key: 'name', title: 'Name', size: 30},
             {key: 'org', title: 'Fed', size: 20},
             {key: 'year', title: 'Year', size: 5},
-            //{key: 'qual', title: 'Разряд', size: 7},
+            //{key: 'qual', title: 'Qual.', size: 7},
             {key: 'bib', title: 'Bib', size: 6},
             {key: 'card_number', title: 'Card1', size: 11},
 			{key: 'comment', title: 'Card2', size: 11},
@@ -191,7 +192,7 @@
 
     new SettingsGenerator([
         {
-            title: 'Табличный вид',
+            title: 'Table view',
             value: !!store.tableView,
             change: function (checked) {
                 store.tableView = checked;
@@ -199,7 +200,7 @@
             }
         },
         {
-            title: 'Номер',
+            title: 'Bib',
             value: Fields.isActive('bib'),
             change: function (checked) {
                 Fields.active('bib', checked);
@@ -207,7 +208,7 @@
             }
         },
         {
-            title: 'Номер чипа',
+            title: 'Card number',
             value: Fields.isActive('card_number'),
             change: function (checked) {
                 Fields.active('card_number', checked);
@@ -215,7 +216,7 @@
             }
         },
         {
-            title: 'Автоскролл',
+            title: 'Auto scroll',
             value: Scrolling.enabled,
             change: function (checked) {
                 Scrolling.enabled = checked;

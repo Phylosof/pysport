@@ -1,3 +1,5 @@
+import logging
+import os
 import platform
 from typing import List
 
@@ -18,6 +20,32 @@ class NoPrinterSelectedException(Exception):
     pass
 
 
+DEFAULT_SPLIT_TEMPLATE = "/split/1_спліти.html"
+
+
+def resolve_split_template(template_path: str) -> str:
+    """The template to print with, or the default one if the file is gone.
+
+    The template name is stored in the race file, which outlives the templates:
+    it may name a file that this installation does not have or has renamed.
+    """
+    template_path = str(template_path or "")
+    if not template_path:
+        return DEFAULT_SPLIT_TEMPLATE
+
+    if template_path.endswith(".html"):
+        in_template_dir = settings.template_dir(*template_path.strip("/").split("/"))
+        if not os.path.isfile(template_path) and not os.path.isfile(in_template_dir):
+            logging.warning(
+                "Split template %s is not found, using %s",
+                template_path,
+                DEFAULT_SPLIT_TEMPLATE,
+            )
+            return DEFAULT_SPLIT_TEMPLATE
+
+    return template_path
+
+
 def split_printout(results: List[Result]):
     obj = race()
 
@@ -31,9 +59,7 @@ def split_printout(results: List[Result]):
         "right": obj.get_setting("print_margin_right", 5.0),
         "bottom": obj.get_setting("print_margin_bottom", 5.0),
     }
-    template_path = obj.get_setting(
-        "split_template", settings.template_dir("split", "1_split_printout.html")
-    )
+    template_path = resolve_split_template(obj.get_setting("split_template", ""))
 
     # don't process results in one group several times while bulk printing, track processed groups
     processed_groups = set()

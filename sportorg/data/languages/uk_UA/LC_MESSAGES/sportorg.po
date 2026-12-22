@@ -1,0 +1,2015 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SportOrg\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-04-12 11:13+0300\n"
+"PO-Revision-Date: 2026-12-22 13:30+0200\n"
+"Last-Translator: SportOrg\n"
+"Language-Team: SportOrg\n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "About"
+msgstr "Про програму"
+
+msgid "Version"
+msgstr "Версія"
+
+msgid "Contributors"
+msgstr "Розробники"
+
+msgid "Home page"
+msgstr "Вебсайт"
+
+msgid "Bib"
+msgstr "Номер"
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Group"
+msgstr "Група"
+
+msgid "Card"
+msgstr "Номер чіпа"
+
+msgid "not found"
+msgstr "не знайдено"
+
+msgid "Template"
+msgstr "Шаблон"
+
+msgid "Choose template"
+msgstr "Вибрати шаблон"
+
+msgid "Open HTML template"
+msgstr "Відкрити HTML-шаблон"
+
+msgid "HTML file (*.html)"
+msgstr "Файл HTML (*.html)"
+
+msgid "Sorting by"
+msgstr "Сортування за"
+
+msgid "Team"
+msgstr "Команда"
+
+msgid "Save As HTML file"
+msgstr "Зберегти як HTML"
+
+msgid "Course properties"
+msgstr "Властивості дистанції"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Length"
+msgstr "Довжина"
+
+msgid "Climb"
+msgstr "Набір висоти"
+
+msgid "Point count"
+msgstr "Кількість КП"
+
+msgid "Controls"
+msgstr "Контрольні пункти"
+
+msgid "Delete CP"
+msgstr "Видалити КП"
+
+msgid "Number CP"
+msgstr "Номер КП"
+
+msgid "Courses"
+msgstr "Дистанції"
+
+msgid "Race Results"
+msgstr "Результати"
+
+msgid "Ok"
+msgstr "Ок"
+
+msgid "Results"
+msgstr "Результати"
+
+msgid "Entry properties"
+msgstr "Редагування спортсмена"
+
+msgid "Change bib"
+msgstr "Змінити номер"
+
+msgid "Change bib tooltip"
+msgstr ""
+"Присвоїти учаснику цей номер.\n"
+"Зміну буде збережено після натискання OK."
+
+msgid "Last name"
+msgstr "Прізвище"
+
+msgid "First name"
+msgstr "Ім'я"
+
+msgid "Birthday title"
+msgstr "Дата нар."
+
+msgid "Birthday"
+msgstr "Дата народження"
+
+msgid "Year of birth"
+msgstr "Рік народження"
+
+msgid "Qualification"
+msgstr "Кваліфікація"
+
+msgid "Start time"
+msgstr "Час старту"
+
+msgid "Start group"
+msgstr "Забіг"
+
+msgid "Punch card #"
+msgstr "Номер чіпа"
+
+msgid "rented card"
+msgstr "оренда чіпа"
+
+msgid "is paid"
+msgstr "сплачено"
+
+msgid "out of competition"
+msgstr "п/к"
+
+msgid "personal participation"
+msgstr "особисто"
+
+msgid "Comment"
+msgstr "Коментар"
+
+msgid "Number already exists"
+msgstr "Номер уже існує"
+
+msgid "Number is unique"
+msgstr "Номер унікальний"
+
+msgid "Card number already exists"
+msgstr "Номер чіпа вже існує"
+
+msgid "Card number is unique"
+msgstr "Номер чіпа унікальний"
+
+msgid "Filter Dialog"
+msgstr "Фільтрування"
+
+msgid "Event properties"
+msgstr "Властивості змагань"
+
+msgid "Main title"
+msgstr "Назва змагань"
+
+msgid "Sub title"
+msgstr "Заголовок"
+
+msgid ""
+"Main event name. This will be used in the printout\n"
+"split header and in some printed protocols."
+msgstr ""
+"Основна назва змагань. Використовується\n"
+"в заголовку друкованих протоколів і картках з результатами."
+
+msgid ""
+"The sub title of the event. It will be used\n"
+"in the header of the printed protocol."
+msgstr ""
+"Підзаголовок змагань. Використовується\n"
+"в шапці друкованих протоколів."
+
+msgid "Short title"
+msgstr "Коротка назва"
+
+msgid ""
+"Brief operator-only label. Shown in the window\n"
+"title and event list, not printed in protocols."
+msgstr ""
+"Лише для оператора. Показується в заголовку\n"
+"вікна та списку змагань, у протоколах не друкується."
+
+msgid "Start date"
+msgstr "Дата початку"
+
+msgid "End date"
+msgstr "Дата завершення"
+
+msgid "Location"
+msgstr "Місце проведення"
+
+msgid "Event type"
+msgstr "Тип змагань"
+
+msgid "Relay legs"
+msgstr "Кількість етапів"
+
+msgid "Chief referee"
+msgstr "Головний суддя"
+
+msgid "Secretary"
+msgstr "Головний секретар"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Group properties"
+msgstr "Властивості групи"
+
+msgid "Full name"
+msgstr "Повна назва"
+
+msgid "Course"
+msgstr "Дистанція"
+
+msgid "Sex"
+msgstr "Стать"
+
+msgid "Min age"
+msgstr "Мінімальний вік"
+
+msgid "Max age"
+msgstr "Максимальний вік"
+
+msgid "Max time"
+msgstr "Контрольний час"
+
+msgid "Start corridor"
+msgstr "Стартовий коридор"
+
+msgid "Order in corridor"
+msgstr "Порядок у коридорі"
+
+msgid "Start interval"
+msgstr "Стартовий інтервал"
+
+msgid "Start fee"
+msgstr "Стартовий внесок"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Best team placing"
+msgstr "Міжнародний принцип"
+
+msgid "Rank calculation"
+msgstr "Виконання розрядів"
+
+msgid "Configuration"
+msgstr "Налаштування"
+
+msgid "Rank"
+msgstr "Ранг"
+
+msgid "Max place"
+msgstr "Макс. місце"
+
+msgid "Result time"
+msgstr "Результат"
+
+msgid "Live"
+msgstr "Онлайн"
+
+msgid "Enable Live"
+msgstr "Увімкнути онлайн"
+
+msgid "Disable Live"
+msgstr "Вимкнути онлайн"
+
+msgid "Token"
+msgstr "Токен"
+
+msgid "Enabled"
+msgstr "Увімкнути"
+
+msgid "URL not valid"
+msgstr "URL недійсний"
+
+msgid "Import persons from table (clipboard)"
+msgstr "Імпорт учасників з таблиці (буфер обміну)"
+
+msgid "Set started numbers"
+msgstr "Введення учасників, що стартували"
+
+msgid "Set not started numbers"
+msgstr "Введення учасників, що не стартували"
+
+msgid "Count started numbers less half"
+msgstr "Операцію неможливо застосувати: стартувало менше половини учасників"
+
+msgid "Label status not started"
+msgstr "Статус для тих, хто не стартував"
+
+msgid "Dialog"
+msgstr "Діалог"
+
+msgid "Source number"
+msgstr "Початковий номер"
+
+msgid "Ivan Ivanov M21 11:09:00"
+msgstr "Іван Іванов Ч21 11:09:00"
+
+msgid "Target number"
+msgstr "Номер, що присвоюється"
+
+msgid "Reserve M60 11:40:00"
+msgstr "Резерв Ч60 11:40:00"
+
+msgid "Remove source"
+msgstr "Видаляти початковий номер"
+
+msgid "Replace source with reserve"
+msgstr "Створити резервного учасника для початкового номера"
+
+msgid "Replacement by bib"
+msgstr "Заміна за стартовим номером"
+
+msgid "Replacement by name"
+msgstr "Заміна за ім'ям і прізвищем"
+
+msgid "Insert new records"
+msgstr "Вставлення нових записів"
+
+msgid "Team properties"
+msgstr "Властивості колективу"
+
+msgid "Country"
+msgstr "Країна"
+
+msgid "Region"
+msgstr "Область"
+
+msgid "City"
+msgstr "Місто"
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Contact"
+msgstr "Контактні дані"
+
+msgid "Printer settings"
+msgstr "Налаштування друку"
+
+msgid "Default printer"
+msgstr "Основний принтер"
+
+msgid "select"
+msgstr "вибрати"
+
+msgid "Default split printer"
+msgstr "Принтер для сплітів"
+
+msgid "Print splits"
+msgstr "Друк сплітів"
+
+msgid "Relay number"
+msgstr "Естафетні номери"
+
+msgid "First relay number"
+msgstr "Перший естафетний номер"
+
+msgid "Report creating"
+msgstr "Створення протоколу"
+
+msgid "Open in browser"
+msgstr "Відкрити в браузері"
+
+msgid "Save to last file"
+msgstr "Зберегти в останній файл"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "DNS"
+msgstr "НЕ СТАРТ."
+
+msgid "DNF"
+msgstr "ЗІЙШОВ"
+
+msgid "Overtime"
+msgstr "ПЕРЕВИЩЕНО КЧ"
+
+msgid "DSQ"
+msgstr "ДИСКВ."
+
+msgid "Days"
+msgstr "Днів"
+
+msgid "Start"
+msgstr "Старт"
+
+msgid "Finish"
+msgstr "Фініш"
+
+msgid "Penalty"
+msgstr "Штраф"
+
+msgid "Penalty laps"
+msgstr "Штрафні кола"
+
+msgid "Penalty legs"
+msgstr "Штраф, кола"
+
+msgid "Splits"
+msgstr "Спліти"
+
+msgid "Scores assign"
+msgstr "Присвоєння очок"
+
+msgid "Value list"
+msgstr "Список значень"
+
+msgid "Formula"
+msgstr "Формула"
+
+msgid "Limit per team"
+msgstr "Ліміт на команду"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "The search has not given any results"
+msgstr "Пошук не дав результатів"
+
+msgid "Languages"
+msgstr "Мова інтерфейсу"
+
+msgid "Theme"
+msgstr "Тема оформлення"
+
+msgid "System"
+msgstr "Системна"
+
+msgid "Light"
+msgstr "Світла"
+
+msgid "Dark"
+msgstr "Темна"
+
+msgid "Show toolbar"
+msgstr "Показати панель інструментів"
+
+msgid "Auto save"
+msgstr "Автозбереження"
+
+msgid "Auto connect to SPORTident station"
+msgstr "Автоматичне підключення станції SPORTident"
+
+msgid "Open recent file"
+msgstr "Відкрити останній файл"
+
+msgid "Use birthday"
+msgstr "Використовувати дату народження, а не лише рік"
+
+msgid "Successful result"
+msgstr "Успішний результат"
+
+msgid "Unsuccessful result"
+msgstr "Неуспішний результат"
+
+msgid "Enable rented card sound"
+msgstr "Увімкнути звук для орендованого чіпа"
+
+msgid "Rented card sound"
+msgstr "Звук для орендованого чіпа"
+
+msgid "Enter number sound"
+msgstr "Звук запиту номера"
+
+msgid "Main settings"
+msgstr "Основні налаштування"
+
+msgid "Functions"
+msgstr "Функції"
+
+msgid "Sounds"
+msgstr "Звуки"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Start times"
+msgstr "Шахматка"
+
+msgid "Start Preparation"
+msgstr "Підготовка до старту"
+
+msgid "Reserves insert"
+msgstr "Вставлення резервних учасників"
+
+msgid "Reserve prefix"
+msgstr "Ім'я для резервних учасників"
+
+msgid "Reserve"
+msgstr "_Резерв"
+
+msgid "Reserves per group, ps"
+msgstr "Кількість резервів на групу, шт."
+
+msgid "Reserves per group, %"
+msgstr "Кількість резервів на групу, %"
+
+msgid "Insert reserves"
+msgstr "Додавати резерви"
+
+msgid "Draw"
+msgstr "Жеребкування"
+
+msgid "Split by start groups"
+msgstr "З урахуванням забігів"
+
+msgid "Split by teams"
+msgstr "З урахуванням колективів"
+
+msgid "Split by regions"
+msgstr "З урахуванням областей"
+
+msgid "Mix groups"
+msgstr "Спільне жеребкування на дистанції"
+
+msgid "Change start time"
+msgstr "Присвоєння стартового часу"
+
+msgid "First start in corridor"
+msgstr "Перший старт"
+
+msgid "Fixed start interval"
+msgstr "Заданий інтервал"
+
+msgid "Take start interval from group settings"
+msgstr "Брати стартовий інтервал з налаштувань груп"
+
+msgid "Start numbers"
+msgstr "Стартові номери"
+
+msgid "Change start numbers"
+msgstr "Присвоювати номери"
+
+msgid "First number"
+msgstr "Перший номер"
+
+msgid "interval"
+msgstr "інтервал"
+
+msgid "Number = corridor + minute"
+msgstr "Номер = коридор + хвилина"
+
+msgid "Number = corridor + order"
+msgstr "Номер = коридор + порядковий номер"
+
+msgid "Start list"
+msgstr "Протокол старту"
+
+msgid "Save to file"
+msgstr "Зберегти у файл"
+
+msgid "Control time change"
+msgstr "Зміщення часу КП"
+
+msgid "Adjust the control time in read cards"
+msgstr "Зміщення часу КП у зчитаних чіпах"
+
+msgid "Start time change"
+msgstr "Зміщення часу старту"
+
+msgid "Add"
+msgstr "Додати"
+
+msgid "Reduce"
+msgstr "Відняти"
+
+msgid "Entries statistics"
+msgstr "Протокол комісії з допуску"
+
+msgid "Team list"
+msgstr "Виписка за командами"
+
+msgid "Teamwork"
+msgstr "Командна робота"
+
+msgid "Type connection"
+msgstr "Тип з'єднання"
+
+msgid "Client"
+msgstr "Клієнт"
+
+msgid "Server"
+msgstr "Сервер"
+
+msgid "Host"
+msgstr "Хост"
+
+msgid "Port"
+msgstr "Порт"
+
+msgid "Client/Server"
+msgstr "Клієнт/Сервер"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "Chat id"
+msgstr "Chat id"
+
+msgid "Parse mode"
+msgstr "Розмітка"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Markdown"
+msgstr "Markdown"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "Penalty time"
+msgstr "Штраф, час"
+
+msgid "Card number"
+msgstr "Номер чіпа"
+
+msgid "Values"
+msgstr "Значення"
+
+msgid "Identifier"
+msgstr "Ідентифікатор"
+
+msgid "Person name"
+msgstr "Ім'я спортсмена"
+
+msgid "Value"
+msgstr "Значення"
+
+msgid "Separator"
+msgstr "Роздільник"
+
+msgid "space"
+msgstr "пробіл"
+
+msgid "tab"
+msgstr "табуляція"
+
+msgid "semicolon"
+msgstr "крапка з комою"
+
+msgid "custom"
+msgstr "користувацький"
+
+msgid "Timekeeping settings"
+msgstr "Налаштування хронометражу"
+
+msgid "Zero time"
+msgstr "Початок змагань"
+
+msgid "Available Ports"
+msgstr "Доступні порти"
+
+msgid "From protocol"
+msgstr "З протоколу"
+
+msgid "Start station"
+msgstr "Стартова станція"
+
+msgid "Control point (0 – any)"
+msgstr "Контрольний пункт (0 – будь-який)"
+
+msgid "Start gate"
+msgstr "Стартова хвіртка"
+
+msgid "Finish time"
+msgstr "Фінішний час"
+
+msgid "Finish station"
+msgstr "Фінішна станція"
+
+msgid "Light beam"
+msgstr "Промінь"
+
+msgid "Assigning a chip when reading"
+msgstr "Присвоєння чіпів під час зчитування"
+
+msgid "Off"
+msgstr "Вимкнено"
+
+msgid "Only unknown members"
+msgstr "Лише невідомі чіпи"
+
+msgid "Always"
+msgstr "Завжди"
+
+msgid "Athlete auto create"
+msgstr "Створювати нових спортсменів"
+
+msgid "Assignment mode"
+msgstr "Режим присвоєння"
+
+msgid "by time"
+msgstr "за часом"
+
+msgid "by scores (rogaine)"
+msgstr "за балами (рогейн)"
+
+msgid "ardf"
+msgstr "ARDF"
+
+msgid "rogain scores"
+msgstr "рогейн (45КП = 4 бали, 78КП = 7 балів)"
+
+msgid "fixed scores"
+msgstr "фіксовані бали за КП"
+
+msgid "minute penalty"
+msgstr "Штраф за кожну прострочену хвилину"
+
+msgid "maximum overrun time"
+msgstr "Макс. перевищення контрольного часу"
+
+msgid "no credit time"
+msgstr "Без відсічки"
+
+msgid "credit time control point"
+msgstr "Номер станції відсічки"
+
+msgid "no penalty"
+msgstr "штраф не нараховується"
+
+msgid "No penalty"
+msgstr "Штраф не нараховується"
+
+msgid "penalty time"
+msgstr "штрафний час"
+
+msgid "Penalty calculation mode: penalty time"
+msgstr "Режим нарахування штрафу: штрафний час"
+
+msgid "penalty laps"
+msgstr "штрафні кола"
+
+msgid "Penalty calculation mode: penalty laps"
+msgstr "Режим нарахування штрафу: штрафні кола"
+
+msgid "counting lap"
+msgstr "оцінювальне коло"
+
+msgid ""
+"Operating mode: evaluation point\n"
+"Print the number of penalty laps instead of splits\n"
+"when a competitor reads out his card"
+msgstr ""
+"Режим роботи: оцінювальне коло\n"
+"Під час зчитування друкувати роздруківку\n"
+"з кількістю штрафних кіл"
+
+msgid "lap station"
+msgstr "станція на штрафному колі"
+
+msgid ""
+"Station number on the penalty lap\n"
+"A competitor must punch at the station\n"
+"each time they pass the penalty lap"
+msgstr ""
+"Номер станції на штрафному колі\n"
+"Спортсмен має відмітитися на станції\n"
+"під час кожного проходження штрафного кола"
+
+msgid "scores off"
+msgstr "очки не розраховуються"
+
+msgid "scores array"
+msgstr "список значень"
+
+msgid "scores formula"
+msgstr "розрахунок очок за формулою"
+
+msgid "scores formula hint"
+msgstr ""
+"Складіть довільну формулу. Підтримуються змінні: \n"
+" leader - результат переможця групи; \n"
+" time - результат учасника"
+
+msgid "Persons in team"
+msgstr "Кількість осіб для командного заліку"
+
+msgid "Grouping"
+msgstr "Групування"
+
+msgid "organization grouping"
+msgstr "групування за колективами"
+
+msgid "region grouping"
+msgstr "групування за областями"
+
+msgid "Sum"
+msgstr "Сума"
+
+msgid "scores"
+msgstr "очки"
+
+msgid "time"
+msgstr "час"
+
+msgid "places"
+msgstr "місця"
+
+msgid "Accuracy"
+msgstr "Враховувати частки сек., знаків"
+
+msgid "Format of competitions"
+msgstr "Формат змагань"
+
+msgid "< 24"
+msgstr "< 24 годин"
+
+msgid "> 24"
+msgstr "> 24 годин"
+
+msgid "SPORTident (Sportiduino, ...) settings"
+msgstr "Чіпи"
+
+msgid "Result processing"
+msgstr "Результат"
+
+msgid "Team results"
+msgstr "Командні результати"
+
+msgid "Scores"
+msgstr "Очки"
+
+msgid "Points gained"
+msgstr "Набрано очок"
+
+msgid "Penalty for finishing late"
+msgstr "Штраф за перевищення"
+
+msgid "Penalty calculation"
+msgstr "Штраф"
+
+msgid "Time settings"
+msgstr "Час"
+
+msgid "Save file before exit?"
+msgstr "Зберегти зміни у файлі?"
+
+msgid "Question"
+msgstr "Запитання"
+
+msgid "Toolbar"
+msgstr "Панель інструментів"
+
+msgid "Groups"
+msgstr "Групи"
+
+msgid "Teams"
+msgstr "Колективи"
+
+msgid "Logs"
+msgstr "Логи"
+
+msgid "Tab doesn't exist"
+msgstr "Розділ не існує"
+
+msgid "No file to auto save"
+msgstr "Ім'я файлу не задано, автозбереження скасовано"
+
+msgid "Create SportOrg file"
+msgstr "Створити файл SportOrg"
+
+msgid "SportOrg file (*.json)"
+msgstr "Файл SportOrg (*.json)"
+
+msgid "Error"
+msgstr "Помилка"
+
+msgid "Cannot create file"
+msgstr "Файл не створено"
+
+msgid "Cannot read file, format unknown"
+msgstr "Не вдається відкрити файл, некоректний формат"
+
+msgid "No result selected"
+msgstr "Результат не вибрано"
+
+msgid "No results to print"
+msgstr "Немає результатів для друку"
+
+msgid "No printer selected"
+msgstr "Принтер не вибрано"
+
+msgid "Please confirm"
+msgstr "Будь ласка, підтвердьте дію"
+
+msgid "Cannot remove group"
+msgstr "Неможливо видалити групу"
+
+msgid "Cannot remove course"
+msgstr "Неможливо видалити дистанцію"
+
+msgid "Cannot remove organization"
+msgstr "Неможливо видалити колектив"
+
+msgid "Open SportOrg file"
+msgstr "Відкрити файл SportOrg"
+
+msgid "Open CSV Winorient file"
+msgstr "Відкрити файл CSV Winorient"
+
+msgid "CSV Winorient (*.csv)"
+msgstr "Файл CSV Winorient (*.csv)"
+
+msgid "Open SFRX file"
+msgstr "Відкрити файл SFRX"
+
+msgid "SFRX (*.sfrx)"
+msgstr "Файл SFRX (*.sfrx)"
+
+msgid "Import error"
+msgstr "Помилка імпорту"
+
+msgid "Open WDB Winorient file"
+msgstr "Відкрити файл WDB Winorient"
+
+msgid "WDB Winorient (*.wdb)"
+msgstr "Файл WDB Winorient (*.wdb)"
+
+msgid "Open Ocad txt v8 file"
+msgstr "Відкрити файл дистанцій OCAD8"
+
+msgid "Ocad classes v8 (*.txt)"
+msgstr "Файл дистанцій OCAD8 (*.txt)"
+
+msgid "Save As WDB file"
+msgstr "Зберегти у файл Winorient (WDB)"
+
+msgid "WDB file (*.wdb)"
+msgstr "Файл Winorient (*.wdb)"
+
+msgid "Export error"
+msgstr "Помилка експорту"
+
+msgid "Save As IOF xml"
+msgstr "Збереження IOF xml"
+
+msgid "IOF xml (*.xml)"
+msgstr "Файл IOF xml (*.xml)"
+
+msgid "Use bib as card number"
+msgstr "Замінити номери чіпів нагрудними номерами"
+
+msgid "Use card number as bib"
+msgstr "Замінити нагрудні номери номерами чіпів"
+
+msgid "No results to change status"
+msgstr "Немає результату для зміни статусу"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "New"
+msgstr "Новий"
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Open"
+msgstr "Відкрити"
+
+msgid "Save As"
+msgstr "Зберегти як"
+
+msgid "Event Settings"
+msgstr "Властивості змагань"
+
+msgid "Import"
+msgstr "Імпорт"
+
+msgid "CSV Winorient"
+msgstr "Файл CSV Winorient"
+
+msgid "WDB Winorient"
+msgstr "Файл WDB Winorient"
+
+msgid "Ocad txt v8"
+msgstr "Дистанції версії OCAD8 (текст)"
+
+msgid "Export"
+msgstr "Експорт"
+
+msgid "Edit"
+msgstr "Редагувати"
+
+msgid "Add object"
+msgstr "Додати запис"
+
+msgid "Delete"
+msgstr "Видалити"
+
+msgid "Text exchange"
+msgstr "Текстовий імпорт/експорт"
+
+msgid "View"
+msgstr "Вигляд"
+
+msgid "Refresh"
+msgstr "Оновити"
+
+msgid "Filter"
+msgstr "Фільтрування"
+
+msgid "Filter reset"
+msgstr "Скинути фільтри"
+
+msgid "Guess courses"
+msgstr "Підбір дистанцій для груп"
+
+msgid "Guess corridors"
+msgstr "Підбір коридорів для груп"
+
+msgid "Relay number assign mode"
+msgstr "Режим присвоєння номерів для естафет"
+
+msgid "Print Bib"
+msgstr "Друк номерів"
+
+msgid "Race"
+msgstr "Змагання"
+
+msgid "Manual finish"
+msgstr "Ручний фініш"
+
+msgid "Add SPORTident result"
+msgstr "Додати результат SPORTident"
+
+msgid "Create report"
+msgstr "Створити протокол"
+
+msgid "Create team results report"
+msgstr "Створити командний протокол"
+
+msgid "Split printout"
+msgstr "Друк сплітів"
+
+msgid "Rechecking"
+msgstr "Перевірити відмітку повторно"
+
+msgid "Penalty removing"
+msgstr "Обнулення штрафу"
+
+msgid "Change status"
+msgstr "Змінити статус"
+
+msgid "Set DNS numbers"
+msgstr "Ввести шахматку"
+
+msgid "Service"
+msgstr "Сервіс"
+
+msgid "On/Off card readout"
+msgstr "Запустити/зупинити зчитування чіпів"
+
+msgid "on/off SPORTident readout"
+msgstr "Запустити/зупинити зчитування чіпів SPORTident"
+
+msgid "on/off Sportiduino readout"
+msgstr "Запустити/зупинити зчитування чіпів Sportiduino"
+
+msgid "on/off SFR readout"
+msgstr "Запустити/зупинити зчитування чіпів SFR"
+
+msgid "Punch system"
+msgstr "Система відмітки"
+
+msgid "Punch system features are disabled"
+msgstr "Функції систем відмітки вимкнено"
+
+msgid "Send selected"
+msgstr "Надіслати вибрані"
+
+msgid "On/Off"
+msgstr "Увімкнути/Вимкнути"
+
+msgid "Send start list"
+msgstr "Надіслати стартовий протокол"
+
+msgid "Send results"
+msgstr "Надіслати результати"
+
+msgid "Resend results"
+msgstr "Надіслати результати повторно"
+
+msgid "Options"
+msgstr "Опції"
+
+msgid "Help"
+msgstr "Допомога"
+
+msgid "Testing"
+msgstr "Тестування"
+
+msgid "Year"
+msgstr "Рік народження"
+
+msgid "Rented card"
+msgstr "Оренда чіпа"
+
+msgid "World code"
+msgstr "Міжнародний код"
+
+msgid "National code"
+msgstr "Національний код"
+
+msgid "Out of competition"
+msgstr "Поза конкурсом"
+
+msgid "Rented stub"
+msgstr "Власний чіп"
+
+msgid "o/c"
+msgstr "п/к"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Place"
+msgstr "Місце"
+
+msgid "Course name"
+msgstr "Дистанція"
+
+msgid "Chip"
+msgstr "Чіп"
+
+msgid "SPORTident readout"
+msgstr "Зчитування SPORTident"
+
+msgid "Yes"
+msgstr "Так"
+
+msgid "No"
+msgstr "Ні"
+
+msgid "MF"
+msgstr "ЧЖ"
+
+msgid "M"
+msgstr "Ч"
+
+msgid "F"
+msgstr "Ж"
+
+msgid "Individual race"
+msgstr "Індивідуальна гонка"
+
+msgid "Mass start"
+msgstr "Мас-старт"
+
+msgid "Pursuit"
+msgstr "Гонка переслідування"
+
+msgid "Relay"
+msgstr "Естафета"
+
+msgid "One man relay"
+msgstr "Естафета одного учасника"
+
+msgid "Sprint relay"
+msgstr "Змішана естафета"
+
+msgid "None"
+msgstr "-"
+
+msgid "Finished"
+msgstr "Фінішував"
+
+msgid "Missing punch"
+msgstr "Непр. відмітка"
+
+msgid "Active"
+msgstr "Активний"
+
+msgid "Inactive"
+msgstr "Неактивний"
+
+msgid "Sporting withdrawal"
+msgstr "Проведено жеребкування"
+
+msgid "Not competing"
+msgstr "Поза конкурсом"
+
+msgid "Moved"
+msgstr "Переміщений"
+
+msgid "Moved up"
+msgstr "Переміщений угору"
+
+msgid "Did not enter"
+msgstr "Не заявлений"
+
+msgid "Cancelled"
+msgstr "Заявку скасовано"
+
+msgid "Closing connection"
+msgstr "Закриття з'єднання"
+
+msgid "Opening port"
+msgstr "Відкриття порту"
+
+msgid "Cannot open port"
+msgstr "Помилка під час відкриття порту"
+
+msgid "Closing port"
+msgstr "Закриття порту"
+
+msgid "Open target WDB file"
+msgstr "Відкрити файл WDB"
+
+msgid "Open source WDB file"
+msgstr "Відкрити файл WDB"
+
+msgid "Save WDB file"
+msgstr "Зберегти файл WDB"
+
+msgid "Margins"
+msgstr "Поля"
+
+msgid "Left"
+msgstr "Ліворуч"
+
+msgid "Top"
+msgstr "Згори"
+
+msgid "Right"
+msgstr "Праворуч"
+
+msgid "Bottom"
+msgstr "Знизу"
+
+msgid "Handicap start time"
+msgstr "Розрахунок старту з результату"
+
+msgid "Handicap mode"
+msgstr "Гандикап"
+
+msgid "Reverse mode"
+msgstr "Зворотний порядок"
+
+msgid "Max gap from leader"
+msgstr "Максимальне відставання для гандикапу"
+
+msgid "Start time for 2 group"
+msgstr "Час старту тих, хто не потрапив до гандикапу"
+
+msgid "Offset after DSQ"
+msgstr "Інтервал після знятих учасників"
+
+msgid "Selected list report"
+msgstr "Виписка за вибраними учасниками"
+
+msgid "Multi day"
+msgstr "Багатоденні змагання"
+
+msgid "Copy"
+msgstr "Копіювати"
+
+msgid "Duplicate"
+msgstr "Дублювати"
+
+msgid "Move up"
+msgstr "Пересунути вгору"
+
+msgid "Move down"
+msgstr "Пересунути вниз"
+
+msgid "Created at"
+msgstr "Створено"
+
+msgid "Import result"
+msgstr "Результат імпорту"
+
+msgid "Persons"
+msgstr "Люди"
+
+msgid "Duplicate card numbers (card numbers are reset)"
+msgstr "Чіпи, що дублюються (номери чіпів обнулено)"
+
+msgid "Bib header not found"
+msgstr "Стовпець «Номер» не знайдено"
+
+msgid "Name header not found"
+msgstr "Стовпець з ім'ям або прізвищем не знайдено"
+
+msgid "Person not found"
+msgstr "Учасника не знайдено"
+
+msgid "Bib not found"
+msgstr "Номер не знайдено"
+
+msgid "Duplicate names"
+msgstr "Імена, що повторюються"
+
+msgid "Competitors"
+msgstr "Учасники"
+
+msgid "Competitor"
+msgstr "Учасник"
+
+msgid "Min year"
+msgstr "Мінімальний рік"
+
+msgid "Max year"
+msgstr "Максимальний рік"
+
+msgid "Is any course"
+msgstr "Будь-яка дистанція"
+
+msgid "Check updates"
+msgstr "Перевірити оновлення"
+
+msgid "Update available"
+msgstr "Доступне оновлення"
+
+msgid "Info"
+msgstr "Інформація"
+
+msgid "You are using the latest version"
+msgstr "Ви використовуєте останню версію"
+
+msgid "Assign result by bib"
+msgstr "Присвоїти результат за номером"
+
+msgid "Assign result by card number"
+msgstr "Присвоїти результат за номером чіпа"
+
+msgid "Result count"
+msgstr "Кількість результатів"
+
+msgid "Import from SportOrg file"
+msgstr "Імпортувати з файлу SportOrg"
+
+msgid "Choose race"
+msgstr "Виберіть гонку"
+
+msgid "Unique id"
+msgstr "Унікальний ідентифікатор"
+
+msgid "Action"
+msgstr "Дія"
+
+msgid "Overwrite"
+msgstr "Перезаписати"
+
+msgid "Ask for a bib when re-reading the card"
+msgstr "Запитувати номер у разі повторного зчитування чіпа"
+
+msgid "Length(m)"
+msgstr "Довжина(м)"
+
+msgid "Qualification title"
+msgstr "Квал."
+
+msgid "Year title"
+msgstr "РН"
+
+msgid "Card title"
+msgstr "№ чіпа"
+
+msgid "World code title"
+msgstr "Міжн. код"
+
+msgid "National code title"
+msgstr "Нац. код"
+
+msgid "Out of competition title"
+msgstr "П/К"
+
+msgid "Max time at"
+msgstr "Контр. час"
+
+msgid "Result count title"
+msgstr "Фініш"
+
+msgid "Start fee title"
+msgstr "Внесок"
+
+msgid "Point count title"
+msgstr "КП"
+
+msgid "Climb title"
+msgstr "Набір,м"
+
+msgid "Min year title"
+msgstr "Мін. РН"
+
+msgid "Max year title"
+msgstr "Макс. РН"
+
+msgid "Max time title"
+msgstr "Контр. час"
+
+msgid "Start interval title"
+msgstr "Інтервал"
+
+msgid "Start corridor title"
+msgstr "Коридор"
+
+msgid "Order in corridor title"
+msgstr "Порядок у кор."
+
+msgid "Length title"
+msgstr "Довжина,м"
+
+msgid "Penalty legs title"
+msgstr "Штр. кола"
+
+msgid "points"
+msgstr "очк."
+
+msgid "Credit"
+msgstr "Відсічка"
+
+msgid "Bib or Name"
+msgstr "Номер або ім'я"
+
+msgid "Rent cards"
+msgstr "Оренда чіпів"
+
+msgid "Restored"
+msgstr "Відновлено"
+
+msgid "Mass edit"
+msgstr "Масове редагування"
+
+msgid "Mass Edit Dialog"
+msgstr "Діалог масового редагування"
+
+msgid "Create new result, if doesn't exist"
+msgstr "Створити новий результат, якщо не існує"
+
+msgid "Max rows count"
+msgstr "Максимальна кількість рядків"
+
+msgid "Don't disqualify"
+msgstr "Не знімати учасників за пропущені КП"
+
+msgid "Max penalty = quantity of cp"
+msgstr "Максимальний штраф = кількість КП"
+
+msgid "Load from file"
+msgstr "Завантажити з файлу"
+
+msgid "Find group by punches"
+msgstr "Знайти групу за відмітками"
+
+msgid "Are you sure you want to reassign the chip number"
+msgstr "Ви впевнені, що хочете перепризначити номер чіпа"
+
+msgid "SportOrg printing"
+msgstr "SportOrg - спліти"
+
+msgid "Team result"
+msgstr "Командний результат"
+
+msgid "from"
+msgstr "з"
+
+msgid "total"
+msgstr "усього"
+
+msgid "Who can win you"
+msgstr "Вас можуть випередити"
+
+msgid "Final result will be known"
+msgstr "Результат визначиться о"
+
+msgid "Result is final"
+msgstr "Вас уже ніхто не випередить"
+
+msgid "Status: OK"
+msgstr "Відмітка: OK"
+
+msgid "Status: DSQ"
+msgstr "Відмітка: ПОМИЛКА"
+
+msgid "Draft results"
+msgstr "Попередні результати"
+
+msgid "Several readout of chip"
+msgstr "Повторне зчитування чіпів"
+
+msgid "Several results"
+msgstr "Новий результат"
+
+msgid "Find next relay leg"
+msgstr "Пошук наступного естафетного етапу"
+
+msgid "Merge punches"
+msgstr "Об'єднання відміток"
+
+msgid "Internal printing"
+msgstr "Стандартний шаблон"
+
+msgid "scale"
+msgstr "масштаб"
+
+msgid "Clone relay legs"
+msgstr "Дублювати етапи для естафет 2x2"
+
+msgid "Minimal bib"
+msgstr "Мінімальний номер"
+
+msgid "Maximal bib"
+msgstr "Максимальний номер"
+
+msgid "Increment"
+msgstr "Збільшення"
+
+msgid "Ctrl+K - send selected"
+msgstr "Ctrl+K - надсилання вибраних учасників"
+
+msgid "Ctrl+K on groups - send start list"
+msgstr "Ctrl+K на групах - надсилання стартового протоколу"
+
+msgid "Several athletes on one minute"
+msgstr "Кілька учасників на 1 хвилині"
+
+msgid "Duplicate timeout"
+msgstr "Тайм-аут повторного зчитування"
+
+msgid "on/off RFID Impinj readout"
+msgstr "Запустити/зупинити зчитування чіпів RFID Impinj"
+
+msgid "allow duplicates"
+msgstr "враховувати всі повторні відмітки"
+
+msgid "Use this option to count one punch several times, e.g. in trails with ring punching"
+msgstr "Використовуйте цю опцію для врахування всіх повторних відміток. Приклад: трейл-забіг на кілька кіл з відміткою на кожному колі"
+
+msgid "Group not found"
+msgstr "Такої групи немає"
+
+msgid "Missed finish"
+msgstr "Немає відмітки на фініші"
+
+msgid "Readout time"
+msgstr "Час зчитування"
+
+msgid "Last control + penalty"
+msgstr "Час останнього КП + штраф"
+
+msgid "Time rounding"
+msgstr "Округлення часу"
+
+msgid "Math rounding"
+msgstr "Математичне округлення"
+
+msgid "Rounding down"
+msgstr "Округлення вниз"
+
+msgid "Rounding up"
+msgstr "Округлення вгору"
+
+msgid "IOF id"
+msgstr "Код IOF Id"
+
+msgid "National id"
+msgstr "Національний Id"
+
+msgid "Id"
+msgstr "Код"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Delete split"
+msgstr "Видалення перегону"
+
+msgid "Delete Split"
+msgstr "Видалення перегону"
+
+msgid "Start CP"
+msgstr "Початковий КП"
+
+msgid "End CP"
+msgstr "Кінцевий КП"
+
+msgid "Max intermediate CP"
+msgstr "Максимум проміжних КП"
+
+msgid "IOF xml"
+msgstr "Файл IOF XML v.3"
+
+msgid "Export to SFR"
+msgstr "Експорт у SFR"
+
+msgid "SFR export not available"
+msgstr "Експорт SFR недоступний"
+
+msgid "Export completed successfully"
+msgstr "Експорт виконано успішно"
+
+msgid "Export completed successfully to {}"
+msgstr "Експорт виконано успішно в {}"
+
+msgid "Export failed"
+msgstr "Помилка експорту"
+
+msgid "No race data found"
+msgstr "Дані змагань не знайдено"
+
+msgid "Export error: {}"
+msgstr "Помилка експорту: {}"
+
+msgid "EntrytList"
+msgstr "EntrytList (заявки)"
+
+msgid "ResultList"
+msgstr "ResultList (результати, лише правильні відмітки)"
+
+msgid "ResultListAllSplits"
+msgstr "ResultList (результати, усі відмітки)"
+
+msgid "StartList"
+msgstr "StartList (протокол старту)"
+
+msgid "CompetitorList"
+msgstr "CompetitorList (список учасників)"
+
+msgid "Online"
+msgstr "Онлайн"
+
+msgid "Save As MS Word file"
+msgstr "Зберегти у файл Word"
+
+msgid "Save As CSV file"
+msgstr "Зберегти у файл CSV"
+
+msgid "SportOrg (*.json)"
+msgstr "Файл SportOrg (*.json)"
+
+msgid "MS Word file (*.docx)"
+msgstr "Файл MS Word (*.docx)"
+
+msgid "Save in UTF-8 encoding"
+msgstr "Зберігати в UTF-8"
+
+msgid "Merge results"
+msgstr "Об'єднання результатів за номером"
+
+msgid "Min. time interval"
+msgstr "Мін. інтервал між КП"
+
+msgid "First CP"
+msgstr "Перший КП"
+
+msgid "CP increment"
+msgstr "Інкремент КП"
+
+msgid "Sending the entire contents of the chip"
+msgstr "Надсилання всього вмісту чіпа"
+
+msgid "Online results sending"
+msgstr "Надсилання онлайн-результатів"
+
+msgid "Online CP sending"
+msgstr "Надсилання проміжних КП"
+
+msgid "Online CP settings"
+msgstr "Налаштування онлайн-КП"
+
+msgid "CP from splits"
+msgstr "КП зі сплітів, вкажіть список КП"
+
+msgid "Finish as CP"
+msgstr "Використовувати фініш як КП з кодом:"
+
+msgid "Ignore punches before start"
+msgstr "Ігнорувати відмітки до старту"
+
+msgid "Did not start"
+msgstr "НЕ СТАРТ."
+
+msgid "Did not finish"
+msgstr "ЗІЙШОВ"
+
+msgid "Disqualified"
+msgstr "ДИСКВ."
+
+msgid "laps"
+msgstr "кіл"
+
+msgid "contain"
+msgstr "містить"
+
+msgid "doesn't contain"
+msgstr "не містить"
+
+msgid "equal to"
+msgstr "дорівнює"
+
+msgid "Clear"
+msgstr "Очистити"
+
+msgid "Count of person"
+msgstr "Кількість осіб"
+
+msgid "Count of groups"
+msgstr "Кількість груп"
+
+msgid "Count of finished"
+msgstr "Фінішували"
+
+msgid "Count of not finished"
+msgstr "Не фінішували"
+
+msgid "Diff"
+msgstr "Відставання"
+
+msgid "Result day/leg"
+msgstr "Поточний день/етап"
+
+msgid "Marked route course generation"
+msgstr "Зміна дистанцій для маркування"
+
+msgid "Specify in each row all control codes separated by comma, e.g. '31,32'"
+msgstr ""
+"Вкажіть у кожному рядку через кому всі номери станцій точки прийняття рішення, наприклад, '31,32'. \n"
+" У дистанціях буде виконано заміни: 31 -> 31(31,32) і 32 -> (31,32). \n"
+" Якщо вказати в кожному рядку лише один номер, буде відновлено початковий стан дистанцій."
+
+msgid "on/off SRPid readout"
+msgstr "Запустити/зупинити зчитування чіпів SRPid"
+
+msgid "Cannot overwrite existing file with new"
+msgstr "Ви намагаєтеся перезаписати наявний файл порожнім новим файлом. Дію скасовано."
+
+msgid "File lock created"
+msgstr "Файл заблоковано"
+
+msgid "File lock released"
+msgstr "Файл розблоковано"
+
+msgid "Cannot open file, already locked"
+msgstr "Помилка відкриття файлу. Файл уже відкрито в іншому вікні"
+
+msgid "Multi day race"
+msgstr "Багатоденна гонка"
+
+msgid "SportOrg HTML"
+msgstr "Файл HTML, SportOrg"
+
+msgid "SportOrg HTML report (*.html)"
+msgstr "Файл HTML, SportOrg (*.html)"
+
+msgid "Open SportOrg HTML file"
+msgstr "Відкрити файл HTML, SportOrg"
+
+msgid "SportOrg SI log"
+msgstr "Файл логу чіпів, SportOrg"
+
+msgid "SportOrg SI log (*.log)"
+msgstr "Файл логу чіпів, SportOrg (*.log)"
+
+msgid "Open SportOrg SI log file"
+msgstr "Відкрити файл логу чіпів, SportOrg"
+
+msgid "SPORTident master station CSV"
+msgstr "Файл CSV майстер-станції SPORTident"
+
+msgid "CSV file (*.csv)"
+msgstr "Файл CSV (*.csv)"
+
+msgid "Open SPORTident master station backup file"
+msgstr "Відкрити файл CSV майстер-станції SPORTident"
+
+msgid "Orgeo.ru CSV"
+msgstr "Файл фінішу orgeo.ru, CSV"
+
+msgid "Open orgeo.ru finish CSV file"
+msgstr "Відкрити файл фінішу orgeo.ru, CSV (https://orgeo.ru/event/export?event_id=XXX&sub_id=Y&format=excel_finish)"
+
+msgid "Miss penalty lap"
+msgstr "Пропущено штрафне коло"
+
+msgid "Templates directory"
+msgstr "Каталог шаблонів"
+
+msgid "Download templates"
+msgstr "Завантажити шаблони"
+
+msgid "Select the templates directory"
+msgstr "Вибрати каталог із шаблонами"
+
+msgid "Open the templates directory"
+msgstr "Відкрити каталог із шаблонами"
+
+msgid "Compress files to gzip"
+msgstr "Зберігати файли у форматі gzip"
+
+msgid ""
+"Download the zipped templates file — Source code (zip/tar.gz),\n"
+"then unzip it and choose your locale"
+msgstr ""
+"Завантажте архів шаблонів — Source code (zip/tar.gz),\n"
+"потім розпакуйте його та виберіть свою мову"
+
+msgid "Extract person middle name"
+msgstr "Виділити по батькові з імені"
+
+msgid "Middle name"
+msgstr "По батькові"
+
+msgid "Multi day issue"
+msgstr "Не всі дні"
+
+msgid "in list"
+msgstr "у списку"
+
+msgid "Gzip compression"
+msgstr "Стиснення gzip"
+
+msgid "Generate SRB file (SFR results board)"
+msgstr "Генерація файлу SRB (SFR results board) під час збереження"
+
+msgid "Assign"
+msgstr "Присвоїти"
+
+msgid "No free numbers available"
+msgstr "Вільних номерів немає"
+
+msgid "Enable encryption (AES-256-GCM)"
+msgstr "Увімкнути шифрування (AES-256-GCM)"
+
+msgid "Encryption key"
+msgstr "Ключ шифрування"
+
+msgid "Generate key"
+msgstr "Згенерувати ключ"
+
+msgid "Run at startup"
+msgstr "Запускати під час старту"
+
+msgid "Server settings"
+msgstr "Налаштування сервера"
+
+msgid "Check race identifier"
+msgstr "Перевіряти ідентифікатор змагань"
+
+msgid "Race identifier does not match, do you want to continue and create a new file?"
+msgstr "Ідентифікатор змагань не збігається. Продовжити та створити новий файл?"
+
+msgid "Teamwork will be disabled, do you really want to continue?"
+msgstr "Командну роботу буде вимкнено. Ви справді хочете продовжити?"
+
+msgid "No port specified"
+msgstr "Порт не вибрано"
+
+msgid "Disconnect from Huichang station"
+msgstr "Відключаю станцію Huichang"
+
+msgid "Not connected to Huichang station"
+msgstr "Станцію Huichang не підключено"
+
+msgid "Open port {}"
+msgstr "Відкриваю порт {}"
+
+msgid "Could not open port {}"
+msgstr "Не вдається відкрити порт {}"
+
+msgid "Not connected to master station"
+msgstr "Станцію зчитування не підключено"
+
+msgid "No response from Huichang station"
+msgstr "Немає відповіді від станції Huichang"
+
+msgid "Internal station data:"
+msgstr "Дані про відмітки зі станції:"
+
+msgid "Huichang"
+msgstr "Huichang"
+
+msgid "Huichang management"
+msgstr "Налаштування Huichang"
+
+msgid "Huichang Management"
+msgstr "Налаштування Huichang"
+
+msgid "Update list of available ports"
+msgstr "Оновити список доступних портів"
+
+msgid "Time Calibration"
+msgstr "Калібрування часу"
+
+msgid "Time Sync"
+msgstr "Синхронізувати"
+
+msgid "Send current system time to the connected station"
+msgstr "Надіслати поточний системний час на підключену станцію"
+
+msgid "Station Number"
+msgstr "Номер станції"
+
+msgid "Clear (6)"
+msgstr "Очищення (6)"
+
+msgid "Superstart (11)"
+msgstr "Суперстарт (11)"
+
+msgid "Start (16)"
+msgstr "Старт (16)"
+
+msgid "Finish (21)"
+msgstr "Фініш (21)"
+
+msgid "Check (27)"
+msgstr "Перевірка (27)"
+
+msgid "Master (250)"
+msgstr "Майстер (250)"
+
+msgid "Other (26-254)"
+msgstr "Інший (26-254)"
+
+msgid "Apply"
+msgstr "Застосувати"
+
+msgid "Set new number for the connected station"
+msgstr "Задати новий номер підключеній станції"
+
+msgid "First select a valid port"
+msgstr "Спочатку виберіть дійсний порт"
+
+msgid "Could not connect to Huichang station"
+msgstr "Не вдається підключитися до станції Huichang"
+
+msgid "Penalty for extra cp"
+msgstr "Штраф за зайві КП"
+
+msgid "Plugins"
+msgstr "Плагіни"
+
+msgid "SFRX"
+msgstr "Файл SFRX"
+
+msgid "Open IOF xml"
+msgstr "Відкрити файл IOF xml"
+
+msgid "Open SportOrg json"
+msgstr "Відкрити файл SportOrg json"
+
+msgid "Select file"
+msgstr "Вибрати файл"
+
+msgid "Select plugin executable"
+msgstr "Вибрати виконуваний файл плагіна"
+
+msgid "Executable files (*)"
+msgstr "Виконувані файли (*)"
+
+msgid "Executable"
+msgstr "Виконуваний файл"
+
+msgid "Arguments"
+msgstr "Аргументи"
+
+msgid "Thread id"
+msgstr "Thread id"
+
+msgid "Disconnect client"
+msgstr "Від'єднати клієнта"
+
+msgid "Connected clients"
+msgstr "Підключені клієнти"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Idle, s"
+msgstr "Неактивність, с"
+
+msgid "Packets"
+msgstr "Пакети"
+
+msgid "Keepalive"
+msgstr "Keepalive"
+
+msgid "Switch Teamwork mode to Server to manage clients"
+msgstr "Щоб керувати клієнтами, перемкніть командну роботу в режим сервера"
+
+msgid "Teamwork server is stopped"
+msgstr "Сервер командної роботи зупинено"
+
+msgid "Wrong key"
+msgstr "Неправильний ключ"

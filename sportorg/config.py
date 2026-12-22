@@ -92,6 +92,7 @@ ICON = icon_dir("sportorg.svg")
 CONFIG_INI = data_dir("config.ini")
 SETTINGS_JSON = data_dir("settings.json")
 
+DEFAULT_LOCALE = "uk_UA"
 LOCALE_DIR = package_data_path("languages")
 
 

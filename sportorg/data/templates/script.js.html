@@ -385,13 +385,23 @@
         };
         SettingsGenerator.prototype.getHiddenButton = function () {
             var el = document.createElement('button');
-            el.appendChild(document.createTextNode('SETTINGS'));
+            el.appendChild(document.createTextNode('НАЛАШТУВАННЯ'));
             var _this = this;
             el.onclick = function (ev) { _this.toggleHidden() };
             return el;
         };
         return SettingsGenerator;
     }());
+
+    // Durations summed over a team or several days may exceed 24 hours,
+    // toHHMMSS() would wrap them like a time of day.
+    function durationToHHMMSS(value) {
+        if (!value) return toHHMMSS(value);
+        var seconds = Math.floor(value / 1000);
+        return [Math.floor(seconds / 3600), Math.floor(seconds % 3600 / 60), seconds % 60].map(function (part) {
+            return String(part).padStart(2, '0');
+        }).join(':');
+    }
 
     function toHHMMSS(value) {
         if (value === 0) {
@@ -494,6 +504,23 @@
                 .substring(1);
         }
         return s4() + s4() + '-' + s4() + '-' + s4() + '-' + s4() + '-' + s4() + s4() + s4();
+    }
+
+    function base64ToBytes(base64) {
+        base64 = base64.replace(/\s+/g, '');
+        const pad = base64.length % 4;
+        if (pad) base64 += '='.repeat(4 - pad);
+        const bin = atob(base64);
+        const arr = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+        return arr;
+    }
+
+    async function gunzipBase64(base64) {
+        const gz = base64ToBytes(base64);
+        const stream = new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'));
+        const ab = await new Response(stream).arrayBuffer();
+        return new TextDecoder().decode(ab);
     }
 </script>
 {% endraw %}

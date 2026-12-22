@@ -77,7 +77,7 @@ class Config(metaclass=Singleton):
         self._configurations = {
             ConfigFile.CONFIGURATION: Configurations(
                 {
-                    "current_locale": "ru_RU",
+                    "current_locale": sportorg_config.DEFAULT_LOCALE,
                     "show_toolbar": True,
                     "open_recent_file": False,
                     "use_birthday": False,
@@ -198,7 +198,11 @@ class Config(metaclass=Singleton):
 
             self.configuration.set(
                 "current_locale",
-                self.parser.get(ConfigFile.LOCALE, "current", fallback="ru_RU"),
+                self.parser.get(
+                    ConfigFile.LOCALE,
+                    "current",
+                    fallback=sportorg_config.DEFAULT_LOCALE,
+                ),
             )
         except Exception as e:
             logging.exception(e)

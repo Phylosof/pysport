@@ -4,6 +4,8 @@
 
 ### Improvements
 
++ Ukrainian localization, used by default; every shipped language is compiled into the build
++ Report and split templates are translated into Ukrainian, their files are renamed accordingly
 + Generation of SRB file (SFR results board) on saving
 + New field - middle name (new Russian requirements)
 + Import of full date of birth
@@ -39,6 +41,11 @@
 
 ### Fixes
 
++ Team reports (sum of time, places, scores) opened empty because of outdated data fields
++ `1_results.html` opened empty; relay start lists showed bibs like `1.2.001`
++ Sums of time over 24 hours were wrapped to zero in team and multi-day reports
++ Word templates failed for groups with 50 and more finishers
++ Split templates failed for results without punches
 + Fixed: multi day race processing - all days are refreshed on the file opening
 + Fixed: SRPid readout, error in byte conversion
 + Fixed: Import from WDB with the rubbish in course object (special characters)
