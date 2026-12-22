@@ -29,7 +29,8 @@
                     name: person.surname + ' ' + person.name,
                     org: (person.organization && String(person.organization.name).slice(0, MAX_ORG_NAME)) || '',
                     qual: Qualification[person.qual],
-                    bib: (person.bib % 1000 + '.' + person.bib / 1000),
+                    bib: (person.bib % 1000 + '.' + ~~(person.bib / 1000)),
+                    _bib: person.bib,
                     card_number: person.card_number,
                     year: person.birth_date ? (new Date(person.birth_date)).getFullYear() : '',
                     start: toHHMMSS(person.start_time),
@@ -40,14 +41,14 @@
         }
         results.sort(function (a, b) {
             if (isRelay && a.start_time === b.start_time) {
-                if (a.bib % 1000 === b.bib % 1000) {
-                    return ~~(a.bib / 1000) - ~~(b.bib / 1000)
+                if (a._bib % 1000 === b._bib % 1000) {
+                    return ~~(a._bib / 1000) - ~~(b._bib / 1000)
                 } else {
-                    return a.bib % 1000 - b.bib % 1000
+                    return a._bib % 1000 - b._bib % 1000
                 }
             }
             if (a.start_time === b.start_time) {
-                return a.bib - b.bib;
+                return a._bib - b._bib;
             }
             return a.start_time - b.start_time
         });
@@ -64,10 +65,10 @@
             for (var _i = 0, resultsList_ = resultsList; _i < resultsList_.length; _i++) {
                 var r = resultsList_[_i];
                 r.index = '';
-                if (r.bib % 1000 !== prevBib) {
+                if (r._bib % 1000 !== prevBib) {
                     index++;
                     results.push({index: index});
-                    prevBib = r.bib % 1000;
+                    prevBib = r._bib % 1000;
                 }
                 results.push(r);
             }

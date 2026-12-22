@@ -20,7 +20,7 @@ def _get_conf_locale_old() -> str:
         logger.exception(e)
         # remove incorrect config
         os.remove(config.CONFIG_INI)
-    return conf.get("locale", "current", fallback="ru_RU")
+    return conf.get("locale", "current", fallback=config.DEFAULT_LOCALE)
 
 
 def _get_conf_locale() -> str:
@@ -29,22 +29,29 @@ def _get_conf_locale() -> str:
         return _get_conf_locale_old()
 
     settings_data = json.loads(file.read_text(encoding="utf-8"))
-    return settings_data.get("locale", "ru_RU")
+    return settings_data.get("locale", config.DEFAULT_LOCALE)
 
 
 locale_current = _get_conf_locale()
 
 
+def get_languages() -> List[str]:
+    return sorted(os.listdir(path=config.LOCALE_DIR))
+
+
 def generate_mo() -> None:
+    """Compile every language: a build has to ship all of them, not only the
+    one the build machine happens to run with."""
     import polib
 
     name = config.NAME.lower()
-    path = config.locale_dir(locale_current, "LC_MESSAGES", name)
-    try:
-        po = polib.pofile(path + ".po")
-        po.save_as_mofile(path + ".mo")
-    except Exception as e:
-        logger.error(str(e))
+    for language in get_languages():
+        path = config.locale_dir(language, "LC_MESSAGES", name)
+        try:
+            po = polib.pofile(path + ".po")
+            po.save_as_mofile(path + ".mo")
+        except Exception as e:
+            logger.error(str(e))
 
 
 if __name__ == "__main__":
@@ -65,10 +72,6 @@ def locale() -> Callable[[str], str]:
         return cat.gettext(message)
 
     return get_text
-
-
-def get_languages() -> List[str]:
-    return os.listdir(path=config.LOCALE_DIR)
 
 
 translate = locale()

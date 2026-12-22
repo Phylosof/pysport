@@ -38,7 +38,7 @@ class Settings:
     settings_version: int = 1
     app_check_updates: bool = True
     theme: str = "system"
-    locale: str = "ru_RU"
+    locale: str = config.DEFAULT_LOCALE
     logging_level: str = "INFO"
     logging_window_row_count: int = 1000
     window_show_toolbar: bool = True
@@ -258,7 +258,9 @@ def import_legacy_config() -> None:
 
     Config().read()
     SETTINGS.app_check_updates = Config().configuration.get("check_updates", True)
-    SETTINGS.locale = Config().configuration.get("current_locale", "ru_RU")
+    SETTINGS.locale = Config().configuration.get(
+        "current_locale", config.DEFAULT_LOCALE
+    )
     SETTINGS.logging_level = Config().configuration.get("logging_level", "INFO")
     SETTINGS.logging_window_row_count = Config().configuration.get(
         "log_window_row_count", 1000

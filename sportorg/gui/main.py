@@ -108,6 +108,8 @@ class Application(metaclass=Singleton):
             with open(settings.middle_names_path(), encoding="utf-8") as f:
                 content = f.readlines()
             PersonMiddleNames().set([x.strip() for x in content])
+        except FileNotFoundError:
+            pass
         except Exception as e:
             logging.exception(str(e))
 

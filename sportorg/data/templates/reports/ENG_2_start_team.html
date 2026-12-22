@@ -76,7 +76,7 @@
             {key: 'name', title: 'Name', size: 35},
             {key: 'group', title: 'Category', size: 5},
             {key: 'year', title: 'Year', size: 5},
-            //{key: 'qual', title: 'Разряд', size: 7},
+            //{key: 'qual', title: 'Qual.', size: 7},
             {key: 'bib', title: 'Bib', size: 6},
             {key: 'card_number', title: 'Card1', size: 11},
 			{key: 'comment', title: 'Card2', size: 11},
@@ -135,11 +135,11 @@
             });
             var infoBlock = document.createElement('div');
            /* if (price) {
-                infoBlock.appendChild(document.createTextNode('Стартовый взнос: ' + price + (paid ? ' - ' + paid + ' = ' + (price - paid) : '')));
+                infoBlock.appendChild(document.createTextNode('Start fee: ' + price + (paid ? ' - ' + paid + ' = ' + (price - paid) : '')));
                 infoBlock.appendChild(document.createElement('br'));
             }
             if (rentedSportidentCards) {
-                infoBlock.appendChild(document.createTextNode('Арендованных ЧИПов: ' + rentedSportidentCards));
+                infoBlock.appendChild(document.createTextNode('Rented cards: ' + rentedSportidentCards));
             }*/
             return infoBlock;
         };
@@ -184,7 +184,7 @@
     render();
     new SettingsGenerator([
         {
-            title: 'Табличный вид',
+            title: 'Table view',
             value: !!store.tableView,
             change: function (checked) {
                 store.tableView = checked;
@@ -192,7 +192,7 @@
             }
         },
         {
-            title: 'Номер',
+            title: 'Bib',
             value: Fields.isActive('bib'),
             change: function (checked) {
                 Fields.active('bib', checked);
@@ -200,7 +200,7 @@
             }
         },
         {
-            title: 'Номер чипа',
+            title: 'Card number',
             value: Fields.isActive('card_number'),
             change: function (checked) {
                 Fields.active('card_number', checked);
@@ -208,7 +208,7 @@
             }
         },
         {
-            title: 'Стартовый взнос',
+            title: 'Start fee',
             value: Fields.isActive('price_show'),
             change: function (checked) {
                 Fields.active('price_show', checked);
@@ -216,7 +216,7 @@
             }
         },
         {
-            title: 'Комментарий',
+            title: 'Comment',
             value: Fields.isActive('comment'),
             change: function (checked) {
                 Fields.active('comment', checked);
@@ -224,18 +224,18 @@
             }
         },
         {
-            title: 'Объединить по коллективам',
+            title: 'Group by team',
             value: true,
             change: function (checked) {
                 render(null, !checked)
             }
         },
         {
-            title: 'Сортировать участников по: ',
+            title: 'Sort competitors by: ',
             value: [
-                {text: 'имени', value: 'name'},
-                {text: 'номеру', value: 'bib'},
-                {text: 'группе', value: 'group'}
+                {text: 'name', value: 'name'},
+                {text: 'bib', value: 'bib'},
+                {text: 'group', value: 'group'}
             ],
             change: function (arr) {
                 render(arr[0]);
